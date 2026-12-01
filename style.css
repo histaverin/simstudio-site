@@ -1,0 +1,15 @@
+@font-face { font-family: Outfit; src: url(Outfit-SemiBold.ttf); font-weight: 600; }
+@font-face { font-family: Outfit; src: url(Outfit-Black.ttf); font-weight: 900; }
+:root { --bg: #06070D; --text: #F4F6FB; --muted: #A9AFC2; --accent: #FFE14D; --line: #EAF0FF22; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 50% 20%, #0E1120 0%, var(--bg) 65%) fixed; color: var(--text);
+       font: 600 17px/1.6 Outfit, system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+header img { width: 64px; height: 64px; border-radius: 50%; }
+h1 { font-weight: 900; font-size: 44px; letter-spacing: .02em; margin: 0; }
+h2 { font-weight: 900; font-size: 22px; margin: 36px 0 8px; }
+.kw { color: var(--accent); }
+p, li { color: var(--muted); }
+a { color: var(--text); text-decoration-color: var(--accent); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
