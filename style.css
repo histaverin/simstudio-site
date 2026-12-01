@@ -13,3 +13,7 @@ h2 { font-weight: 900; font-size: 22px; margin: 36px 0 8px; }
 p, li { color: var(--muted); }
 a { color: var(--text); text-decoration-color: var(--accent); }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+nav { display: flex; gap: 20px; justify-content: flex-end; font-size: 15px; margin: -40px 0 32px; }
+nav a { color: var(--muted); }
+.badge { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 14px; color: var(--text); }
+code { color: var(--text); }
